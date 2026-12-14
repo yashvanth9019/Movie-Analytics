@@ -2,8 +2,8 @@
 
 ## Project ownership
 - **Project owner / student:** Yashvanth Rao
-- **Project title:** IMDb Movie Analysis with Power BI
-- **Tools:** Power BI, Python, Pandas, Pillow
+- **Project title:** Movie Analysis with Power BI
+- **Tools:** Power BI
 
 This copy has been prepared and customized for **Yashvanth Rao** as the project owner for academic presentation. The original project structure, analytical work, dataset, and dashboard content are retained.
 
@@ -14,10 +14,7 @@ This project is based on the public GitHub repository by **Gopi Ashokan**: [IMDB
 An interactive Power BI dashboard to analyze factors associated with IMDb movie performance. The analysis covers genres, language, duration, directors, budgets, gross earnings, and IMDb scores.
 
 ## Key technologies and skills
-- Python
 - Power BI
-- Pandas
-- Pillow
 
 ## Installation
 Install the required packages:
