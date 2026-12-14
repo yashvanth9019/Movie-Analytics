@@ -1,0 +1,3 @@
+Project Owner: Yashvanth Rao
+Project: IMDb Movie Analysis with Power BI
+Based on original public repository by Gopi Ashokan. See README.md and LICENSE.md for attribution and license details.
